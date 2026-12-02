@@ -6,6 +6,8 @@ venv/
 .env.*
 HANDOFF.md
 .wallets/
+*.key
+*secret*
 .pytest_cache/
 demo/frames/
 *.log
