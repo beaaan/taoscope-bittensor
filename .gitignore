@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+HANDOFF.md
+.wallets/
+.pytest_cache/
+demo/frames/
+*.log
